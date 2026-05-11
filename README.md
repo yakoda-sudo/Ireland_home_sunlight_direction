@@ -56,6 +56,8 @@ Recalibrate Coordinates
 python sunnyday_on_map.py --eircode "A96 T927" --month 5 --recalibrate
 
 ⸻
+<img width="960" height="1020" alt="image" src="https://github.com/user-attachments/assets/066f76de-555b-4f25-a662-0401b2d6bc01" />
+
 
 First-Time Calibration
 
